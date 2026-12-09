@@ -1,7 +1,6 @@
 # wf-wdx
 Web application for user management, control, and data protection
-mkdir benday && cd benday
-# ضع index.html هنا
+mkdir benday && cd benday index.html 
 git init
 git add index.html
 git commit -m "Initial Benday page"
